@@ -2,7 +2,7 @@ import axios from "axios";
 
 // Create an axios instance with base URL of your backend
 const api = axios.create({
-  baseURL: "http://localhost:8080", // backend server
+  baseURL: "http://localhost:8080", // Spring Boot backend
 });
 
 // Attach JWT token automatically to every request (if exists)
